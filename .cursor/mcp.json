@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "investt-dev": {
+      "command": "node",
+      "args": ["mcp/investt-dev-server/dist/server.js"]
+    }
+  }
+}

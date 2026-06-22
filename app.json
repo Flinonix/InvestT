@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "InvestT",
+    "slug": "investt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.investt"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Чтобы показывать погоду для вашего местоположения на виджете доски."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Приложение сохраняет выбранные фото во вложениях заметок и стикеров на доске."
+        }
+      ],
+      "expo-image",
+      [
+        "expo-notifications",
+        {
+          "sounds": [],
+          "enableBackgroundRemoteNotifications": false
+        }
+      ],
+      "expo-web-browser",
+      "expo-sharing",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Чтобы сохранить карточку профиля в галерею.",
+          "savePhotosPermission": "Разрешите сохранение карточки профиля в галерею (PNG)."
+        }
+      ]
+    ]
+  }
+}
